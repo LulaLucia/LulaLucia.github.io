@@ -427,6 +427,9 @@ width: 90%;
 .skill-chart li .chart-percentage.ninety-five-percent {
 width: 95%; 
 }
+.skill-chart li .chart-percentage.one-hundred-percent {
+width: calc(100% + 9px); 
+}
 
 
 /* slide in */
@@ -667,5 +670,59 @@ width: 95%;
 @media only screen and (max-width: 768px) {
   .bg-text:after {
     right: 0;
+  }
+}
+
+
+.skill-chart li {
+  margin-bottom: 25px;
+}
+
+.skill-chart .skill-title {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.skill-chart .chart-header p {
+  font-size: 15px;
+  font-weight: 400;
+  color: #666;
+  margin-top: 4px;
+  margin-bottom: 12px;
+}
+
+.skill-chart li .chart-border {
+  border: none;
+  height: 3px;
+  background-color: var(--bs-primary);
+  border-radius: 15px;
+}
+
+.skill-chart li .chart-percentage {
+  display: none;
+}
+
+.contact-description {
+  max-width: 600px;
+  margin: 25px auto;
+  line-height: 1.8;
+}
+
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+#contact .section-header {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 576px) {
+  #contact h2 {
+    font-size: 3rem;
   }
 }
